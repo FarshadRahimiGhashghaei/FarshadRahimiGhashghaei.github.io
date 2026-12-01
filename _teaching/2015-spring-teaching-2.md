@@ -1,25 +1,21 @@
 ---
-title: "Workshop Instructor – Techniques for Increasing Focus & Motivation"
+title: "Workshop Instructor – 'Deep Learning'"
 collection: teaching
 type: "Educational Workshop"
 #permalink: /teaching/2025-time-management-workshop
-venue: "Dana Mandegar Pars Institute"
-date: 2025-08-01
+venue: "Iran Journals"
+date: Jul 2026 - Aug 2026
 location: "Iran"
 ---
 
-Served as an instructor in the educational workshop **“Techniques for Increasing Focus and Motivation in Inactive Students”** for a total of **24 hours**.
+Served as an instructor in the educational workshop for a total of **2 hours**.
 
 ## Responsibilities
 
-- Teaching practical techniques to improve student focus and motivation
-- Introducing cognitive and behavioral strategies for increasing classroom engagement
-- Guiding participants through interactive activities and applied learning methods
-- Supporting educators in addressing academic inactivity and low student participation
-
-## Certificate Details
-
-- Role: Workshop Instructor
-- Duration: 24 hours
-- Certificate Issue Date: 2025/08/01
-- Recipient: Farshad Rahimi Ghashghaei
+- Planned and delivered a workshop introducing deep learning concepts and applications.
+- Prepared lesson plans, slides, examples, and guided activities for participants with different levels of prior knowledge.
+- Explained neural network fundamentals, including layers, activation functions, loss functions, and model training.
+- Introduced common architectures such as convolutional neural networks and recurrent neural networks, where relevant.
+- Demonstrated deep learning workflows, including data preparation, model building, training, and evaluation.
+- Guided participants through practical exercises using relevant tools or frameworks, where applicable.
+- Answered questions and used participant feedback to reinforce understanding and adjust explanations.
