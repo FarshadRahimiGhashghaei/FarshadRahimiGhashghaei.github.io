@@ -8,6 +8,10 @@ date: Feb 2022 - Sep 2022
 location: "Iran"
 ---
 
+Served as a Teaching Assistant (TA) in the university classes.
+
+## Responsibilities
+
 - Supported undergraduate students in understanding core operating systems concepts, including processes, threads, memory management, file systems, and concurrency.
 - Assisted with laboratory sessions and practical exercises, where applicable.
 - Explained course material and helped students troubleshoot programming or systems-related assignments.
