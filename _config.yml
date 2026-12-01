@@ -26,11 +26,11 @@ author:
   avatar           : "Farshad.png"
   name             : "Farshad Rahimi Ghashghaei"
   pronouns         : # example: "she/her"  
-  bio              : "<small>Researcher in Quantum Information Science</small>"
-  location         : "United Kingdom / Iran"
+  bio              : "Quantum Information Theory Researcher | Network Security Engineer | MSc in Cyber Security | IEEE Author & Reviewer"
+  location         : "Tehran, Iran"
   employer         : #"Red Brick University"
   uri              : # URL
-  email            : "farshad.rahimighashghaei@mail.bcu.ac.uk" 
+  email            : "farshad.rgh.me@gmail.com" 
 
   # Academic websites
   academia         : # URL
@@ -76,7 +76,7 @@ author:
   weibo            : # Username
   wikipedia        : # Username
   xing             : # Username
-  youtube          : # Username
+  youtube          : "https://www.youtube.com/@Farshad-RahimiGhashghaei"
   zhihu            : # Username
 
 # Publication Category - The following the list of publication categories and their headings
