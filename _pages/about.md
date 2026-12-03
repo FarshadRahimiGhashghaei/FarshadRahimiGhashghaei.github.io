@@ -7,10 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-I am Farshad Rahimi Ghashghaei, a researcher in quantum information science with a master’s degree in cyber security from Birmingham City University, United Kingdom. During my master’s, I focused on quantum cryptography, quantum control, and the application of artificial intelligence techniques (machine learning, deep learning, and reinforcement learning) to quantum computation.
+I am Farshad Rahimi Ghashghaei, a researcher in quantum information science with a master’s degree in cybersecurity from Birmingham City University, United Kingdom. My research interests include quantum cryptography, quantum control, and the use of machine learning, deep learning, and reinforcement learning in quantum computing.
 
-The foundations and applications of quantum information are the main topics of my research, with a focus on how the ideas of quantum mechanics could affect secure information processing, communication, and computation in the future. I am especially interested in the connection of quantum mechanics and information theory, and in designing quantum systems that go beyond classical limits.
+My work brings together quantum information, computer science, cybersecurity, and physics. I am interested in how quantum mechanics and information theory can inform secure communication and computation, and in how quantum systems can be designed and controlled to address problems beyond the reach of classical approaches. I am also interested in the role of machine learning in quantum-system control, optimization, and computation.
 
-With a background in physics, computer science, and cyber security, I take an interdisciplinary approach that links theoretical insights with practical applications in emerging technologies. My long-term goal is to contribute to the development of scalable and efficient quantum systems that can transform how information is processed and secured.
+I currently work as a Network Engineer, where I continue to build practical experience with computer networks and information systems. Alongside my professional work, I am preparing to pursue doctoral research. I hope to contribute to research that connects theoretical questions with practical challenges in quantum technologies, cybersecurity, and intelligent computing.
 
-I am preparing to apply for PhD programs with the goal of contributing to both the theory and the practical development of quantum technologies. In the meantime, I stay engaged with the field through research collaborations, workshops, and independent study, while continuing to develop my skills in quantum programming, quantum algorithms, and hybrid quantum–classical methods.
+My long-term goal is to help develop secure, scalable, and efficient quantum technologies. I am particularly interested in PhD opportunities that would let me investigate these topics through rigorous research and interdisciplinary collaboration.
